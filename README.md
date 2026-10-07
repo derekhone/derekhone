@@ -82,10 +82,11 @@ These experiments test whether authenticated human intent survives machine trans
 
 *On September 1, 2026, Remnant Fieldworks Inc. submitted NSF PESOSE Track 3 Proposal #2641427 titled "ExecutionProof — An Open-Source Ecosystem for Verifiable Pre-Execution Authorization of Autonomous Actions." The proposal references a founder-led experimental corpus of 106 preregistered experiments across 12 research families. Submission does not constitute NSF endorsement, peer review, validation, or award.*
 
-### Current Research Record — live (September 2026)
-**106** canonical experiments (frozen at federal snapshot) + **CIF-LAAD Validation Series** (8 experiments, 42 scenario-mode units; candidate study pending ratification as a new research family)
-**90** published Zenodo works across 124 versions — [remnant-fieldworks community](https://zenodo.org/communities/remnant-fieldworks/) — latest: [CIF-LAAD Validation Series](https://doi.org/10.5281/zenodo.22255738) (published 2026-09-02)
-**16** public repositories · **8** pending non-provisional USPTO patent applications — all other figures unchanged from federal snapshot.
+### Current Research Record — live (October 2026)
+**108** canonical experiments across **13** research families
+**96 PASS · 9 preserved FAIL · 3 special-status** — negatives preserved, not deleted
+**93** published Zenodo works — [remnant-fieldworks community](https://zenodo.org/communities/remnant-fieldworks/)
+**16** public repositories · **8** pending non-provisional USPTO patent applications
 
 Internal/founder-led experimental corpus; independent academic validation is the next phase.
 
