@@ -1,0 +1,98 @@
+Record ID,Area,Short label,Item type,Zenodo record,Related GitHub repository by topic
+24322610,Receipts,ProofRecord and AAR interoperability,Research release candidate,https://zenodo.org/records/24322610,proofrecord-aar-interop
+23407994,Agent governance,EP-AGENT-001 across four frameworks,Results,https://zenodo.org/records/23407994,executionproof-ep-agent-001
+23407844,Agent governance,EP-AGENT-001 study design,Preregistration,https://zenodo.org/records/23407844,executionproof-ep-agent-001
+23248351,Cryptographic policy,EP-PQC-001 and remediation,Study package,https://zenodo.org/records/23248351,executionproof-ep-pqc-001
+23094904,GPU governance,CUDA-EP-001R1,Retest,https://zenodo.org/records/23094904,executionproof-testbeds
+23094900,GPU governance,CUDA-EP-001,Original study,https://zenodo.org/records/23094900,executionproof-testbeds
+22666466,Witness composition,CompositionProof-2,Longitudinal study,https://zenodo.org/records/22666466,compositionproof-testbeds
+22262862,CIF,CIF-LAAD characterization,Simulation,https://zenodo.org/records/22262862,cif-phase1-testbeds
+22151847,Feasibility,CITADEL series,Study package,https://zenodo.org/records/22151847,
+22036966,Hardware governance,EXECUTE_ENABLE,Specification,https://zenodo.org/records/22036966,
+22036953,Authorization,Proof Carrying Execution,Protocol,https://zenodo.org/records/22036953,
+21668343,CIF,Ancient systems studies,Case series,https://zenodo.org/records/21668343,cif-ancient-systems-test-series
+22003045,Hardware governance,EPHRC,Prototype study,https://zenodo.org/records/22003045,
+22002833,Authorization,AUTH series,Study package,https://zenodo.org/records/22002833,executionproof-testbeds
+22002829,Authorization,IB series,Study package,https://zenodo.org/records/22002829,executionproof-testbeds
+21940858,Authorization,EP-SEC series,Study package,https://zenodo.org/records/21940858,executionproof-testbeds
+21937122,Quantum governance,Quantum governance testbed,Study package,https://zenodo.org/records/21937122,quantum-governance-testbed
+21927329,Simulation,DM-003,Erratum,https://zenodo.org/records/21927329,dark-matter-quantum-sim
+21927042,Intent fidelity,IF-04 and IF-06,Study update,https://zenodo.org/records/21927042,intent-fidelity-testbed
+21926995,Simulation,Dark photon and Majorana mass,Classical results,https://zenodo.org/records/21926995,dark-matter-quantum-sim
+21926912,Simulation,Dark matter models,Original study,https://zenodo.org/records/21926912,dark-matter-quantum-sim
+21911272,Intent fidelity,Intent fidelity testbed,Original study,https://zenodo.org/records/21911272,intent-fidelity-testbed
+21819351,Mathematics,Inheritance Math Framework,Framework,https://zenodo.org/records/21819351,inheritance-math
+21777032,Standards,RF-100,Standard,https://zenodo.org/records/21777032,rf-100
+21760695,Cryptographic policy,ProofRecord verification,Verification pack,https://zenodo.org/records/21760695,executionproof-testbeds
+21754005,Cryptographic policy,ExecutionProof PQ custody,Custody study,https://zenodo.org/records/21754005,executionproof-testbeds
+21753238,CIF,Coherent Inheritance Framework,Framework,https://zenodo.org/records/21753238,cif-phase1-testbeds
+21753235,Treasury,Two-person rule for AI agents,Policy brief,https://zenodo.org/records/21753235,
+21716831,CIF,Ancient systems studies,Case series,https://zenodo.org/records/21716831,cif-ancient-systems-test-series
+21630273,Authorization,ARK-493 to ARK-498,Study package,https://zenodo.org/records/21630273,executionproof-testbeds
+21465639,Authorization,ARK-499 to ARK-503,Study package,https://zenodo.org/records/21465639,executionproof-testbeds
+21462612,Authorization,ARK-493 to ARK-498,Study package,https://zenodo.org/records/21462612,executionproof-testbeds
+21438245,Quantum witnesses,TRINITY-2,Study,https://zenodo.org/records/21438245,trinity-testbeds
+21436794,Quantum witnesses,TRINITY-1,Study,https://zenodo.org/records/21436794,trinity-testbeds
+21436092,Quantum witnesses,OMNI-1,Study,https://zenodo.org/records/21436092,omni-testbeds
+21434832,Quantum witnesses,WITNESS-3,Study,https://zenodo.org/records/21434832,witness-testbeds
+21434413,Performance,ARK-492,Study record,https://zenodo.org/records/21434413,executionproof-testbeds
+21434411,Performance,ARK-491,Study record,https://zenodo.org/records/21434411,executionproof-testbeds
+21434409,Performance,ARK-490,Study record,https://zenodo.org/records/21434409,executionproof-testbeds
+21434407,Performance,ARK-489,Study record,https://zenodo.org/records/21434407,executionproof-testbeds
+21434405,Performance,ARK-488,Study record,https://zenodo.org/records/21434405,executionproof-testbeds
+21434402,Performance,ARK-487,Study record,https://zenodo.org/records/21434402,executionproof-testbeds
+21434400,Performance,ARK-486,Study record,https://zenodo.org/records/21434400,executionproof-testbeds
+21434398,Performance,ARK-485,Study record,https://zenodo.org/records/21434398,executionproof-testbeds
+21433485,Authorization,ARK-482,Study record,https://zenodo.org/records/21433485,executionproof-testbeds
+21433483,Authorization,ARK-481,Study record,https://zenodo.org/records/21433483,executionproof-testbeds
+21433479,Authorization,ARK-480,Study record,https://zenodo.org/records/21433479,executionproof-testbeds
+21433476,Authorization,ARK-479,Study record,https://zenodo.org/records/21433476,executionproof-testbeds
+21433473,Authorization,ARK-478,Study record,https://zenodo.org/records/21433473,executionproof-testbeds
+21433469,Authorization,ARK-477,Study record,https://zenodo.org/records/21433469,executionproof-testbeds
+21433465,Authorization,ARK-476,Study record,https://zenodo.org/records/21433465,executionproof-testbeds
+21433463,Authorization,ARK-475,Study record,https://zenodo.org/records/21433463,executionproof-testbeds
+21433461,Authorization,ARK-474,Study record,https://zenodo.org/records/21433461,executionproof-testbeds
+21433459,Authorization,ARK-473,Study record,https://zenodo.org/records/21433459,executionproof-testbeds
+21433457,Authorization,ARK-472,Study record,https://zenodo.org/records/21433457,executionproof-testbeds
+21433455,Authorization,ARK-471,Study record,https://zenodo.org/records/21433455,executionproof-testbeds
+21433453,Authorization,ARK-470,Study record,https://zenodo.org/records/21433453,executionproof-testbeds
+21433451,Authorization,ARK-469,Study record,https://zenodo.org/records/21433451,executionproof-testbeds
+21433449,Authorization,ARK-468,Study record,https://zenodo.org/records/21433449,executionproof-testbeds
+21433111,Performance,ARK-484,Study record,https://zenodo.org/records/21433111,executionproof-testbeds
+21433081,Authorization,ARK-467,Study record,https://zenodo.org/records/21433081,executionproof-testbeds
+21433076,Authorization,ARK-466,Study record,https://zenodo.org/records/21433076,executionproof-testbeds
+21433074,Authorization,ARK-465,Study record,https://zenodo.org/records/21433074,executionproof-testbeds
+21433072,Authorization,ARK-464,Study record,https://zenodo.org/records/21433072,executionproof-testbeds
+21433070,Authorization,ARK-463,Study record,https://zenodo.org/records/21433070,executionproof-testbeds
+21432889,Authorization,ARK-462,Study record,https://zenodo.org/records/21432889,executionproof-testbeds
+21432887,Authorization,ARK-461,Study record,https://zenodo.org/records/21432887,executionproof-testbeds
+21432883,Authorization,ARK-460,Study record,https://zenodo.org/records/21432883,executionproof-testbeds
+21432879,Authorization,ARK-459,Study record,https://zenodo.org/records/21432879,executionproof-testbeds
+21432647,Performance,ARK-483,Study record,https://zenodo.org/records/21432647,executionproof-testbeds
+21432645,Authorization,ARK-458,Study record,https://zenodo.org/records/21432645,executionproof-testbeds
+21430455,Quantum witnesses,CHRONO-1,Study,https://zenodo.org/records/21430455,chrono-testbeds
+21430451,Quantum witnesses,BELLWETHER-3,Study,https://zenodo.org/records/21430451,bellwether-testbeds
+21430446,Quantum witnesses,BELLWETHER-2,Study,https://zenodo.org/records/21430446,bellwether-testbeds
+21430442,Quantum witnesses,BELLWETHER-1,Study,https://zenodo.org/records/21430442,bellwether-testbeds
+21425381,Quantum witnesses,WITNESS-2,Study,https://zenodo.org/records/21425381,witness-testbeds
+21424324,Quantum witnesses,WITNESS-1,Study,https://zenodo.org/records/21424324,witness-testbeds
+21423750,Authorization,ARK-448,Study record,https://zenodo.org/records/21423750,executionproof-testbeds
+21423746,Authorization,ARK-447,Study record,https://zenodo.org/records/21423746,executionproof-testbeds
+21423744,Authorization,ARK-446,Study record,https://zenodo.org/records/21423744,executionproof-testbeds
+21423742,Authorization,ARK-445b,Retest,https://zenodo.org/records/21423742,executionproof-testbeds
+21423738,Authorization,ARK-445,Study record,https://zenodo.org/records/21423738,executionproof-testbeds
+21423732,Authorization,ARK-444,Study record,https://zenodo.org/records/21423732,executionproof-testbeds
+21423730,Authorization,ARK-443,Study record,https://zenodo.org/records/21423730,executionproof-testbeds
+21423728,Authorization,ARK-442,Study record,https://zenodo.org/records/21423728,executionproof-testbeds
+21421742,Authorization,ARK-457,Study record,https://zenodo.org/records/21421742,executionproof-testbeds
+21420310,Authorization,ARK-450,Study record,https://zenodo.org/records/21420310,executionproof-testbeds
+21420107,Authorization,ARK-456,Study record,https://zenodo.org/records/21420107,executionproof-testbeds
+21419480,Authorization,ARK-451,Study record,https://zenodo.org/records/21419480,executionproof-testbeds
+21419198,Authorization,ARK-453,Study record,https://zenodo.org/records/21419198,executionproof-testbeds
+21418935,Authorization,ARK-454,Study record,https://zenodo.org/records/21418935,executionproof-testbeds
+21418404,Authorization,ARK-455b,Retest,https://zenodo.org/records/21418404,executionproof-testbeds
+21418388,Authorization,ARK-455,Study record,https://zenodo.org/records/21418388,executionproof-testbeds
+21398731,Authorization,ARK-441,Study record,https://zenodo.org/records/21398731,executionproof-testbeds
+21386213,Agent governance,VaultProof Agent Guard,Alpha release,https://zenodo.org/records/21386213,vaultproof-agent-guard
+21344745,Authorization,VBE-1,Hardware study,https://zenodo.org/records/21344745,executionproof-testbeds
+21343713,CIF,UIP Phase 1,Closed program,https://zenodo.org/records/21343713,cif-phase1-testbeds

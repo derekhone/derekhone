@@ -13,6 +13,12 @@ Payment authorization is the first production deployment boundary. The same arch
 
 ---
 
+## December 2026 research update
+
+[Read the Remnant Fieldworks research record](research/RF-PUB-002/README.md) · [Five-page report](research/RF-PUB-002/RF-PUB-002-Research-Record.pdf) · [Study index](research/RF-PUB-002/historical-study-index.csv)
+
+The December 15 edition covers local tests of payment authorization, withdrawal and recovery, with a portfolio index across research areas. It includes failures and open questions. The dated counts below are historical. Use individual study records for current results.
+
 ## Public Repository Map
 
 ### 🏢 Product
@@ -82,7 +88,7 @@ These experiments test whether authenticated human intent survives machine trans
 
 *On September 1, 2026, Remnant Fieldworks Inc. submitted NSF PESOSE Track 3 Proposal #2641427 titled "ExecutionProof — An Open-Source Ecosystem for Verifiable Pre-Execution Authorization of Autonomous Actions." The proposal references a founder-led experimental corpus of 106 preregistered experiments across 12 research families. Submission does not constitute NSF endorsement, peer review, validation, or award.*
 
-### Current Research Record — live (October 2026)
+### October 2026 snapshot (historical counts pending reconciliation)
 **108** canonical experiments across **13** research families
 **96 PASS · 9 preserved FAIL · 3 special-status** — negatives preserved, not deleted
 **93** published Zenodo works — [remnant-fieldworks community](https://zenodo.org/communities/remnant-fieldworks/)
@@ -107,7 +113,7 @@ Negative results are preserved. Remediation experiments are run and preregistere
 - **Company:** [remnantfieldworks.com](https://remnantfieldworks.com)
 - **Governance standard:** [RF-100 on GitHub](https://github.com/derekhone/rf-100) · [DOI](https://doi.org/10.5281/zenodo.21777032)
 - **EP-SEC adversarial series:** [Zenodo DOI](https://doi.org/10.5281/zenodo.21940858)
-- **Full corpus index:** [Zenodo community](https://zenodo.org/communities/remnant-fieldworks/)
+- **Research community:** [Zenodo community](https://zenodo.org/communities/remnant-fieldworks/)
 - **Contact:** derek@ownerremnantfieldworks.com
 
 ---

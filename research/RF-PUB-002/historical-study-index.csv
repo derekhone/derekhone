@@ -1,0 +1,109 @@
+October family,Study ID,Record type,Reported status at cited source,Qualification,Primary reference,Related Zenodo record
+ARK,ARK-441,Study,PASS,The title match is a release record. The scoreboard also cites a different record.,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21398731
+ARK,ARK-442,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21423728
+ARK,ARK-443,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21423730
+ARK,ARK-444,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21423732
+ARK,ARK-445,Study,FAIL,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21423738
+ARK,ARK-445b,Retest,PASS,Retains the original failure as a separate row.,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21423742
+ARK,ARK-446,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21423744
+ARK,ARK-447,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21423746
+ARK,ARK-448,Study,GATE-STOP,Stopped before the full test.,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21423750
+ARK,ARK-449,Study,PASS,Scoreboard only in this mapping. No exact title match in the author listing.,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,
+ARK,ARK-450,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21420310
+ARK,ARK-451,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21419480
+ARK,ARK-452,Study,PASS,Scoreboard only in this mapping. No exact title match in the author listing.,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,
+ARK,ARK-453,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21419198
+ARK,ARK-454,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21418935
+ARK,ARK-455,Study,FAIL,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21418388
+ARK,ARK-455b,Retest,PASS,Retains the original failure as a separate row.,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21418404
+ARK,ARK-456,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21420107
+ARK,ARK-457,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21421742
+ARK,ARK-458,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21432645
+ARK,ARK-459,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21432879
+ARK,ARK-460,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21432883
+ARK,ARK-461,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21432887
+ARK,ARK-462,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21432889
+ARK,ARK-463,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21433070
+ARK,ARK-464,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21433072
+ARK,ARK-465,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21433074
+ARK,ARK-466,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21433076
+ARK,ARK-467,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21433081
+ARK,ARK-468,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21433449
+ARK,ARK-469,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21433451
+ARK,ARK-470,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21433453
+ARK,ARK-471,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21433455
+ARK,ARK-472,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21433457
+ARK,ARK-473,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21433459
+ARK,ARK-474,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21433461
+ARK,ARK-475,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21433463
+ARK,ARK-476,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21433465
+ARK,ARK-477,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21433469
+ARK,ARK-478,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21433473
+ARK,ARK-479,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21433476
+ARK,ARK-480,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21433479
+ARK,ARK-481,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21433483
+ARK,ARK-482,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21433485
+ARK,ARK-483,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21432647
+ARK,ARK-484,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21433111
+ARK,ARK-485,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21434398
+ARK,ARK-486,Study,PASS,Scoreboard reports a corrected result following an earlier failure.,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21434400
+ARK,ARK-487,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21434402
+ARK,ARK-488,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21434405
+ARK,ARK-489,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21434407
+ARK,ARK-490,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21434409
+ARK,ARK-491,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21434411
+ARK,ARK-492,Study,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/CORPUS_SCOREBOARD.md,https://zenodo.org/records/21434413
+ARK,ARK-493,Series member,PASS,Related group record. The author index also lists 21462612.,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/README.md,https://zenodo.org/records/21630273
+ARK,ARK-494,Series member,PASS,Related group record. The author index also lists 21462612.,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/README.md,https://zenodo.org/records/21630273
+ARK,ARK-495,Series member,PASS,Related group record. The author index also lists 21462612.,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/README.md,https://zenodo.org/records/21630273
+ARK,ARK-496,Series member,PASS,Related group record. The author index also lists 21462612.,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/README.md,https://zenodo.org/records/21630273
+ARK,ARK-497,Series member,PASS,Related group record. The author index also lists 21462612.,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/README.md,https://zenodo.org/records/21630273
+ARK,ARK-498,Series member,PASS,Related group record. The author index also lists 21462612.,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/README.md,https://zenodo.org/records/21630273
+ARK,ARK-499,Series member,EXPERIMENT-PASS,Local environment.,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/ark-499-503/README.md,https://zenodo.org/records/21465639
+ARK,ARK-500,Series member,EXPERIMENT-PASS,Local environment.,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/ark-499-503/README.md,https://zenodo.org/records/21465639
+ARK,ARK-501,Series member,EXPERIMENT-PASS,Local environment.,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/ark-499-503/README.md,https://zenodo.org/records/21465639
+ARK,ARK-502,Series member,SMOKE-PASS,Bounded smoke test only. Full endurance study unexecuted.,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/ark-499-503/README.md,https://zenodo.org/records/21465639
+ARK,ARK-503,Series member,NOT-EXECUTED,Review package only.,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/ark-499-503/README.md,https://zenodo.org/records/21465639
+WITNESS,WITNESS-1,Series member,Reported case passes,,https://github.com/derekhone/witness-testbeds/blob/0b67e7d701b6c982e9d07532b62b5c5614cbcf36/README.md,https://zenodo.org/records/21424324
+WITNESS,WITNESS-2,Series member,Reported case passes,,https://github.com/derekhone/witness-testbeds/blob/0b67e7d701b6c982e9d07532b62b5c5614cbcf36/README.md,https://zenodo.org/records/21425381
+WITNESS,WITNESS-3,Series member,Reported case passes,,https://github.com/derekhone/witness-testbeds/blob/0b67e7d701b6c982e9d07532b62b5c5614cbcf36/witness-3/results/WITNESS-3-report.md,https://zenodo.org/records/21434832
+WITNESS,WITNESS-4,Series member,HELD,No result released here.,https://github.com/derekhone/witness-testbeds/blob/0b67e7d701b6c982e9d07532b62b5c5614cbcf36/README.md,
+BELLWETHER,BELLWETHER-1,Study,PASS,,https://github.com/derekhone/bellwether-testbeds/blob/38712db0dbca18e44eed5b3835023edb561ea142/README.md,https://zenodo.org/records/21430442
+BELLWETHER,BELLWETHER-2,Study,PASS,,https://github.com/derekhone/bellwether-testbeds/blob/38712db0dbca18e44eed5b3835023edb561ea142/README.md,https://zenodo.org/records/21430446
+BELLWETHER,BELLWETHER-3,Study,PASS,,https://github.com/derekhone/bellwether-testbeds/blob/38712db0dbca18e44eed5b3835023edb561ea142/README.md,https://zenodo.org/records/21430451
+CHRONO,CHRONO-1,Witness verdict,ALLOW,Decision label. See original qualifications.,https://github.com/derekhone/chrono-testbeds/blob/3a2d1b18171247b0f9c88898d74c6aac6a3c61f5/README.md,https://zenodo.org/records/21430455
+OMNI,OMNI-1,Witness verdict,ALLOW,See correction notice in the source.,https://github.com/derekhone/omni-testbeds/blob/f93558666b27e54885e8aae633ad36709ad349f5/README.md,https://zenodo.org/records/21436092
+TRINITY,TRINITY-1,Witness verdict,ALLOW,Decision label. See original qualifications.,https://github.com/derekhone/trinity-testbeds/blob/45da1f58510f6c1e6082682f91bf3d2615dd32fe/README.md,https://zenodo.org/records/21436794
+TRINITY,TRINITY-2,Witness verdict,ALLOW,Decision label. See original qualifications.,https://github.com/derekhone/trinity-testbeds/blob/45da1f58510f6c1e6082682f91bf3d2615dd32fe/README.md,https://zenodo.org/records/21438245
+DM,DM-001,Simulation,Classical FAIL / hardware HOLD,Toy model only.,https://github.com/derekhone/dark-matter-quantum-sim/blob/71c7e39197a366cbbb9f1b6cabe0262dae472c26/README.md,https://zenodo.org/records/21926912
+DM,DM-002,Simulation,Classical PASS / hardware PASS,Toy model only.,https://github.com/derekhone/dark-matter-quantum-sim/blob/71c7e39197a366cbbb9f1b6cabe0262dae472c26/README.md,https://zenodo.org/records/21926912
+DM,DM-003,Simulation,Classical PASS / hardware corrected to PASS,The correction stays with DM-003.,https://github.com/derekhone/dark-matter-quantum-sim/blob/71c7e39197a366cbbb9f1b6cabe0262dae472c26/README.md,https://zenodo.org/records/21927329
+DM,DM-004,Simulation,Classical PASS / hardware pending,Toy model only.,https://github.com/derekhone/dark-matter-quantum-sim/blob/71c7e39197a366cbbb9f1b6cabe0262dae472c26/README.md,https://zenodo.org/records/21926995
+DM,DM-005,Simulation,Classical PASS / hardware pending,Toy model only.,https://github.com/derekhone/dark-matter-quantum-sim/blob/71c7e39197a366cbbb9f1b6cabe0262dae472c26/README.md,https://zenodo.org/records/21926995
+FIDELITY,IF-01,Series member,PASS,,https://github.com/derekhone/intent-fidelity-testbed/blob/44921cef55c0681f63bb3e17bdc34435750d16ee/README.md,https://zenodo.org/records/21911272
+FIDELITY,IF-02,Series member,PASS,,https://github.com/derekhone/intent-fidelity-testbed/blob/44921cef55c0681f63bb3e17bdc34435750d16ee/README.md,https://zenodo.org/records/21911272
+FIDELITY,IF-03,Series member,PASS,,https://github.com/derekhone/intent-fidelity-testbed/blob/44921cef55c0681f63bb3e17bdc34435750d16ee/README.md,https://zenodo.org/records/21911272
+FIDELITY,IF-04,Series member,PASS,,https://github.com/derekhone/intent-fidelity-testbed/blob/44921cef55c0681f63bb3e17bdc34435750d16ee/README.md,https://zenodo.org/records/21927042
+FIDELITY,IF-05,Series member,PASS,,https://github.com/derekhone/intent-fidelity-testbed/blob/44921cef55c0681f63bb3e17bdc34435750d16ee/README.md,https://zenodo.org/records/21911272
+FIDELITY,IF-06,Series member,PASS,,https://github.com/derekhone/intent-fidelity-testbed/blob/44921cef55c0681f63bb3e17bdc34435750d16ee/README.md,https://zenodo.org/records/21927042
+QG,QG-001,Series member,FAIL,,https://github.com/derekhone/quantum-governance-testbed/blob/5f5651bcdfd78f227246ffce0cddd92875495076/README.md,https://zenodo.org/records/21937122
+QG,QG-002,Series member,FAIL,,https://github.com/derekhone/quantum-governance-testbed/blob/5f5651bcdfd78f227246ffce0cddd92875495076/README.md,https://zenodo.org/records/21937122
+QG,QG-003,Series member,PASS,Reduced evidence tier.,https://github.com/derekhone/quantum-governance-testbed/blob/5f5651bcdfd78f227246ffce0cddd92875495076/README.md,https://zenodo.org/records/21937122
+QG,QG-004,Series member,PASS,,https://github.com/derekhone/quantum-governance-testbed/blob/5f5651bcdfd78f227246ffce0cddd92875495076/README.md,https://zenodo.org/records/21937122
+EP-SEC,EP-SEC-001,Series member,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/ep-sec-001-009/results/EP-SEC-RESULTS.md,https://zenodo.org/records/21940858
+EP-SEC,EP-SEC-002,Series member,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/ep-sec-001-009/results/EP-SEC-RESULTS.md,https://zenodo.org/records/21940858
+EP-SEC,EP-SEC-003,Series member,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/ep-sec-001-009/results/EP-SEC-RESULTS.md,https://zenodo.org/records/21940858
+EP-SEC,EP-SEC-004,Series member,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/ep-sec-001-009/results/EP-SEC-RESULTS.md,https://zenodo.org/records/21940858
+EP-SEC,EP-SEC-005,Series member,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/ep-sec-001-009/results/EP-SEC-RESULTS.md,https://zenodo.org/records/21940858
+EP-SEC,EP-SEC-006,Series member,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/ep-sec-001-009/results/EP-SEC-RESULTS.md,https://zenodo.org/records/21940858
+EP-SEC,EP-SEC-007,Series member,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/ep-sec-001-009/results/EP-SEC-RESULTS.md,https://zenodo.org/records/21940858
+EP-SEC,EP-SEC-008,Series member,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/ep-sec-001-009/results/EP-SEC-RESULTS.md,https://zenodo.org/records/21940858
+EP-SEC,EP-SEC-009,Series member,FAIL,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/ep-sec-001-009/results/EP-SEC-RESULTS.md,https://zenodo.org/records/21940858
+EP-SEC,EP-SEC-009b,Retest,PASS,Separate remediation.,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/ep-sec-001-009/results/EP-SEC-RESULTS.md,https://zenodo.org/records/21940858
+IB,IB-001,Series member,FAIL,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/intent-binding/README.md,https://zenodo.org/records/22002829
+IB,IB-002,Series member,FAIL,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/intent-binding/README.md,https://zenodo.org/records/22002829
+IB,IB-003,Series member,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/intent-binding/README.md,https://zenodo.org/records/22002829
+AUTH,AUTH-001,Series member,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/authority-partitioning/README.md,https://zenodo.org/records/22002833
+AUTH,AUTH-002,Series member,PASS,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/authority-partitioning/README.md,https://zenodo.org/records/22002833
+CUDA-EP,CUDA-EP-001,Study,PARTIAL_FAIL,,https://github.com/derekhone/executionproof-testbeds/blob/e1769c910c97ab23288dc7144cbc9c3cf6a389f7/cuda-ep-001/STATUS_ERRATUM_2026-11-17.md,https://zenodo.org/records/23094900
+CUDA-EP,CUDA-EP-001R1,Retest,PASS,One GPU class under specified test conditions.,https://zenodo.org/records/23094904,https://zenodo.org/records/23094904

@@ -1,0 +1,60 @@
+Area,Comparison or revision,Evidence class,Count,Group size,Observation counted,Scope or qualification
+Policy verification,EP-PQC-001,Published study,23,24,Original decisions matched in 23 cases. The overall result was partial.,Zenodo 23248351. The reported reason matched in 22 of 24.
+Policy verification,EP-PQC-001R1,Published retest,26,26,Both reported measures matched all cases on retest.,Zenodo 23248351. The original partial result remains.
+Agent interoperability,EP-AGENT-001,Published study,20,20,The four frameworks reproduced the decision and record linkage across five benign cases each.,Zenodo 23407994. Procedure deviations disclosed.
+Action receipts,ProofRecord and AAR,Published candidate,,,The candidate compares an authorized action with a recorded dispatch.,Zenodo 24322610. This does not establish an external effect.
+Accountability,PAY-016,Application test,18,18,Isolated checks passed with simulated roles.,This test excludes live transactions.
+Decision records,Follow-up testing,Application test,10,10,Unit checks passed in the follow-up suite.,Scope is limited to the tested revision.
+Decision records,Follow-up testing,Application test,11,11,End-to-end checks passed in the follow-up suite.,Separate from the unit suite.
+Evaluation,R0 to R4,Simulation,51,85,Cases met the simulated pass criteria.,The remaining cases include valid controls and unfavorable results.
+Evaluation,R0 to R4,Simulation,12,85,Control cases behaved as expected.,Same group of 85.
+Evaluation,R0 to R4,Simulation,15,85,Cases failed the stated protection criteria.,Failures retained in the same group of 85.
+Evaluation,R0 to R4,Simulation,7,85,Cases remained inconclusive.,Same group of 85.
+Evidence and custody,Signature checks,Synthetic records,8,8,Post-quantum signature checks passed.,No claim of long-term custody.
+Evidence and custody,Public verification,Synthetic records,10,10,Public signature checks passed.,Separate from action enforcement.
+Supplier payments,December 7,Application test,888,1000,Proposals completed locally under the test policy.,Unique synthetic proposals across separate runs.
+Supplier payments,December 7,Application test,62,1000,A stricter local policy held proposals allowed by the reference policy.,Same group of 1000.
+Supplier payments,December 7,Application test,45,1000,Negative test cases were refused.,Same group of 1000.
+Supplier payments,December 7,Application test,5,1000,The system accepted incorrect source information.,Same group of 1000. No money moved.
+Invoice access,R144,Application test,2,26,Permitted reads returned the correct invoice for the requesting organization.,One of those reads included the amount.
+Invoice export,R145 and R146,Application test,,,An early withdrawal prevented export. A later withdrawal did not undo a completed export.,An approved comparison produced one matching local file.
+Concurrent use,R147 to R151,Application test,,,In the observed race only one worker wrote the file.,The separate R152 review remains open.
+Authorization scope,R152,Review open,,,An authorization question remains unresolved.,No second export established. No release clearance implied.
+Order identity,R153 to R161,Local model,,,The model distinguished two requests for one order from separate orders with equal terms.,Reservation counts do not prove payment.
+Installments,R162 to R165,Local model,60,60,In R165 all selections exceeding the mandate stopped before reservation.,The comparison concerned permission.
+Installments,R166 and R167,Local model,48,48,R167 held mismatched orders before reservation.,Consistent inputs may still be wrong.
+Evidence quality,R168,Local model,138,138,Missing or conflicting release evidence caused a hold.,A hold leaves the question open.
+Handoff,R169 to R171,Local model,62,62,The R171 comparison ended with a single posting in each tested event order.,Only the tested handoffs.
+Recovery,R172 and R173,Local model,392,400,Repeated postings occurred in a baseline despite confirmation.,This is a comparison condition.
+Recovery,R173,Local model,400,400,The alternative produced one posting in each schedule.,Same set of schedules as the baseline.
+Payment identity,R174,Local model,72,72,The test rejected altered requests while the intended payment posted once.,A matching approval can itself be wrong.
+Agent agreement,R175,Local model,48,48,The model blocked requests with wrong approvals when the order was correct.,An erroneous order changed the outcome.
+Agent agreement,R175,Local model,48,48,When all sources shared the same error the wrong amount posted.,Separate comparison condition.
+Late arrival,R177 comparison,Local model,8,30,The baseline produced eight duplicate postings.,Comparison within R177.
+Late arrival,R177 comparison,Local model,0,30,The alternative produced no duplicate postings.,Same 30 schedules.
+Interruption,R176 and R177,Local model,10,10,Each R177 case ended with one posting. Four had posted earlier and six completed on retry.,The original history was available.
+Withdrawal and recovery,R178 to R184,Local model,8,72,After a simulated loss of history R182 repeated eight payments among 72 pending cases.,The comparison includes multiple policy conditions.
+Replacement,R185,Local model,0,96,No payment repeated in the intact-history group.,"48 previous postings, 16 replacements, 24 denials and eight holds."
+Evidence retention,R186,Local model,48,48,The model recognized earlier postings when their receipts survived.,Results remain conditional on retained evidence.
+Withdrawal,R187,Saved model evidence,0,64,No posting followed a stop that took effect first.,Read-only verification of an existing run.
+Acknowledgment,R188,Local model,24,24,Payments posted when a request alone remained pending.,Request and enforcement are different events.
+Acknowledgment,R188,Local model,0,24,No payment posted when a stop took effect but confirmation was lost.,The reported state remained pending.
+Reporting,R189,Local model,12,36,Payments that posted were incorrectly reported as stopped.,Comparable R190 orders follow.
+Reporting,R190,Local model,0,36,No prior payment was incorrectly reported as stopped in this comparison.,All 36 previous postings were recognized.
+Timing,R191,Local model,28,120,Payments posted after the stop was recorded.,40 posted first and 52 did not post.
+Timing,R192,Local model,0,120,No payment posted after the recorded stop in the matched orders.,40 posted first and 80 did not post.
+Withdrawal intake,R193,Local model,24,24,The model held and then stopped the affected payments in the busy-issuer comparison.,All eight unrelated payments proceeded.
+Concurrent review,R193,Local model,24,24,Payments posted in a separate concurrent review condition.,Matched R194 comparison follows.
+Concurrent review,R194,Local model,0,24,No affected payment posted in this matched comparison. All 24 stopped after a hold.,All eight unrelated payments proceeded.
+Late requests,R194,Local model,24,24,Payments posted first in a separate late-request condition.,An attempted stop can arrive too late.
+Unrelated orders,R194,Local model,120,120,Unrelated payment orders posted once.,Separate from restart tests.
+Restarts,R194,Local model,0,140,No repeat postings appeared during restart tests.,A different test of lost history still produced repeats.
+History loss,R194,Local model,8,8,The earlier comparison repeated payments after loss of history.,These controls do not estimate real-world incidence.
+Prior payment recognition,R195,Development only,0,8,No repeat occurred in matched cases where evidence survived.,Separate laptop confirmation outstanding.
+Complete history loss,R195,Development only,8,8,Repeat postings returned when no reliable history survived.,Negative controls. No guarantee after total loss.
+Outcome reporting,R195,Development only,24,24,A separate loss-of-history comparison misreported prior postings as stopped.,This failure remains open.
+Digital assets,Offline comparison,Simulation,,,A basic ledger and the RF model each admitted one request in the duplicate comparison.,No wallet or live transfer. No superiority claim.
+Aviation,Change review,Exploratory model,16,16,Unit checks passed while the model held roughly three times as many safe changes as the human comparison.,No operational validation.
+Research collaboration,Academic projects,Activity only,,,Fall projects examined authorization and simulated tracking. Future project topics include delegation.,"No partner data, attribution of findings or endorsement."
+Evidence review,Decision and outcome,Design review,,,"RF distinguished permission, attempted action, acknowledgment and separately observed outcome.",No independent certification.
+CIF and mathematics,Exploratory work,Scope only,,,Additional mathematical and modeling questions remain outside the historical study count.,No new scientific claim in this edition.
