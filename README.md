@@ -17,6 +17,8 @@ Payment authorization is the first production deployment boundary. The same arch
 
 [Read the Remnant Fieldworks research record](research/RF-PUB-002/README.md) · [Five-page report](research/RF-PUB-002/RF-PUB-002-Research-Record.pdf) · [Study index](research/RF-PUB-002/historical-study-index.csv)
 
+Cite version 1.0 on Zenodo · [10.5281/zenodo.25260623](https://doi.org/10.5281/zenodo.25260623) · © 2026 Remnant Fieldworks Inc. All rights reserved. Public reading and citation only.
+
 The December 15 edition covers local tests of payment authorization, withdrawal and recovery, with a portfolio index across research areas. It includes failures and open questions. The dated counts below are historical. Use individual study records for current results.
 
 ## Public Repository Map
