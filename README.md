@@ -13,13 +13,23 @@ Payment authorization is the first production deployment boundary. The same arch
 
 ---
 
-## December 2026 research update
+## Research library · December 15, 2026
 
-[Read the Remnant Fieldworks research record](research/RF-PUB-002/README.md) · [Five-page report](research/RF-PUB-002/RF-PUB-002-Research-Record.pdf) · [Study index](research/RF-PUB-002/historical-study-index.csv)
+[**Investor brief · 1 page**](research/RF-ExecutionProof-Investor-Brief.pdf) · [**Browse by research area**](research/README.md) · [**Experiment catalog**](research/RF-PUB-004/catalog.md) · [**Cite on Zenodo**](https://doi.org/10.5281/zenodo.25263762)
 
-Cite version 1.0 on Zenodo · [10.5281/zenodo.25260623](https://doi.org/10.5281/zenodo.25260623) · © 2026 Remnant Fieldworks Inc. All rights reserved. Public reading and citation only.
+The library collects **196 findings across 16 sections**. It includes 134 study entries, 16 simulation entries, seven retests and 39 revision results. Some share test cases. The count describes the catalog and cannot be used as a count of independent experiments.
 
-The December 15 edition covers local tests of payment authorization, withdrawal and recovery, with a portfolio index across research areas. It includes failures and open questions. The dated counts below are historical. Use individual study records for current results.
+**Can a buyer still stop a payment?** Across the same 120 simulated event sequences, 28 payments posted after a recorded stop in R191 and zero in R192. In a separate R194 timing test, the stop came too late in all 24 cases. RF used local mock payments. No funds moved.
+
+| Publication | Read on GitHub | Cite the archived edition |
+| --- | --- | --- |
+| RF-PUB-004 · Experiment Library | [36-page report](research/RF-PUB-004/RF-PUB-004-Experiment-Library.pdf) · [Results table](research/RF-PUB-004/experiments.csv) | [10.5281/zenodo.25263762](https://doi.org/10.5281/zenodo.25263762) |
+| RF-PUB-003 · Q4 Research Reconciliation | [Portfolio](research/RF-PUB-003/portfolio.md) · [Revision register](research/RF-PUB-003/revision-register.md) | [10.5281/zenodo.25262535](https://doi.org/10.5281/zenodo.25262535) |
+| RF-PUB-002 · Research Record | [Five-page report](research/RF-PUB-002/RF-PUB-002-Research-Record.pdf) · [Historical index](research/RF-PUB-002/historical-study-index.csv) | [10.5281/zenodo.25260623](https://doi.org/10.5281/zenodo.25260623) |
+
+© 2026 Remnant Fieldworks Inc. All rights reserved for these reports and tables. Public reading and citation only. Earlier works retain their own terms.
+
+---
 
 ## Public Repository Map
 
@@ -37,7 +47,7 @@ The December 15 edition covers local tests of payment authorization, withdrawal 
 ### 🛡️ Adversarial Security
 | Repository | Series |
 |-----------|-------|
-| [executionproof-testbeds](https://github.com/derekhone/executionproof-testbeds) `/ep-sec-001-009/` | EP-SEC — adversarial bypass testing against the enforcement boundary. Includes EP-SEC-009 FAIL (direct tool invocation bypass) and EP-SEC-009b PASS (remediation). [Zenodo DOI](https://doi.org/10.5281/zenodo.21940858) |
+| [executionproof-testbeds](https://github.com/derekhone/executionproof-testbeds) `/ep-sec-001-009/` | EP-SEC policy tests. EP-SEC-009 failed and the separate EP-SEC-009b retest passed. [Zenodo DOI](https://doi.org/10.5281/zenodo.21940858) |
 
 ### ⚙️ Intent Binding & Authority Partitioning
 | Series | Location | Experiments | Status |
@@ -78,9 +88,11 @@ These experiments test whether authenticated human intent survives machine trans
 
 ---
 
-## Research Record
+## Historical research snapshots
 
-### Federal Snapshot — 2026-09-01
+These counts reflect what RF reported at the dates shown. The [December library](research/README.md) distinguishes studies, simulations, retests and engineering revisions.
+
+### September 1, 2026 · Federal snapshot
 **106** documented design-before-execution experiments across **12 research families**
 
 **95 PASS · 8 preserved FAIL · 4 remediated FAIL→PASS** — negatives preserved, not deleted
@@ -90,7 +102,7 @@ These experiments test whether authenticated human intent survives machine trans
 
 *On September 1, 2026, Remnant Fieldworks Inc. submitted NSF PESOSE Track 3 Proposal #2641427 titled "ExecutionProof — An Open-Source Ecosystem for Verifiable Pre-Execution Authorization of Autonomous Actions." The proposal references a founder-led experimental corpus of 106 preregistered experiments across 12 research families. Submission does not constitute NSF endorsement, peer review, validation, or award.*
 
-### October 2026 snapshot (historical counts pending reconciliation)
+### October 2026 snapshot
 **108** canonical experiments across **13** research families
 **96 PASS · 9 preserved FAIL · 3 special-status** — negatives preserved, not deleted
 **93** published Zenodo works — [remnant-fieldworks community](https://zenodo.org/communities/remnant-fieldworks/)
@@ -121,3 +133,4 @@ Negative results are preserved. Remediation experiments are run and preregistere
 ---
 
 *Built in faith. Tested in public. Claims kept narrower than the evidence.*
+
